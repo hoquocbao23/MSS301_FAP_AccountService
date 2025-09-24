@@ -1,0 +1,25 @@
+tracer:
+  property: "I AM THE DEFAULT"
+
+spring:
+  application:
+    name: "productserver"
+  jpa:
+    database: "POSTGRESQL"
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: "org.hibernate.dialect.PostgreSQLDialect"
+    hibernate:
+      ddl-auto: create
+
+
+  datasource:
+    url: "jdbc:postgresql://trolley.proxy.rlwy.net:53846/railway"
+    username: "postgres"
+    password: "CRjLVAofXASphzIjiDaDTdoaVIgGnTBr"
+    testWhileIdle: true
+    validationQuery: "SELECT 1"
+    driver-class-name: org.postgresql.Driver
+
+

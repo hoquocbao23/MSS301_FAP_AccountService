@@ -12,7 +12,7 @@ import com.sba302.s1accountserviceproject.service.AccountService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 
-import javax.security.auth.login.AccountNotFoundException;
+
 import java.util.List;
 import java.util.stream.Collectors;
 

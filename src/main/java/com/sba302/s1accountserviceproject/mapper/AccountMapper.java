@@ -1,9 +1,9 @@
 package com.sba302.s1accountserviceproject.mapper;
 
-import com.sba302.s1accountserviceproject.dto.request.AccountRequest;
 import com.sba302.s1accountserviceproject.dto.response.AccountResponse;
 import com.sba302.s1accountserviceproject.entity.Account;
 import org.springframework.stereotype.Component;
+
 
 @Component
 public class AccountMapper {
